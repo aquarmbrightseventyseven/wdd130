@@ -292,3 +292,237 @@ footer .copyright {
         justify-content: center;
     }
 }
+
+/* =========================================
+   Contact Us Page
+========================================= */
+
+/* Main page heading */
+main > h1 {
+    margin: 24px 0;
+    text-align: center;
+}
+
+/* Company information */
+.company-info {
+    margin: 24px 0;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.company-info h2 {
+    margin-bottom: 12px;
+}
+
+.company-info p {
+    margin: 8px;
+    padding: 4px;
+}
+
+.company-info address {
+    margin: 12px 0;
+    font-style: normal;
+    line-height: 1.8;
+}
+
+.company-info a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Contact content: map and form */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 24px 0;
+    padding: 16px;
+    background-color: var(--secondary-color);
+}
+
+.contact-content > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+/* Google Map */
+.contact-map {
+    min-width: 0;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+/* Contact form */
+.contact-form {
+    min-width: 0;
+}
+
+.contact-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid #aab7c4;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+.contact-form legend {
+    padding: 0 8px;
+    font-family: var(--heading-font);
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-item label {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    border: 1px solid #aab7c4;
+    border-radius: 4px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Message purpose radio buttons */
+.contact-form .message-purpose {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #cbd5df;
+    border-radius: 4px;
+}
+
+.message-purpose label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.message-purpose input[type="radio"],
+.newsletter input[type="checkbox"] {
+    accent-color: var(--primary-color);
+}
+
+/* Newsletter checkbox */
+.contact-form .newsletter label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+/* Submit button */
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    color: #ffffff;
+    background-color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button:hover,
+.contact-form button:focus {
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+}
+
+/* Employee profiles */
+.employee-profiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 20px;
+    background-color: var(--secondary-color);
+}
+
+.employee-profiles h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.employee-profiles figure {
+    min-width: 0;
+    text-align: center;
+}
+
+.employee-profiles img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center top;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+.employee-profiles figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* =========================================
+   Contact Page Responsive Design
+========================================= */
+
+@media (max-width: 600px) {
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content > h2 {
+        grid-column: 1;
+    }
+
+    .contact-map iframe {
+        height: 280px;
+    }
+
+    .employee-profiles {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-profiles h2 {
+        grid-column: 1;
+    }
+
+    .employee-profiles img {
+        height: 250px;
+    }
+}
