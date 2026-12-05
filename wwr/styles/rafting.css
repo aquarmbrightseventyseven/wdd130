@@ -1,6 +1,9 @@
-/* Exciting Expeditions - Rafting Site Stylesheet */
+/* =====================================================
+   EXCITING EXPEDITIONS - RAFTING SITE STYLESHEET
+   Author: Bright Yaw Aquarm
+===================================================== */
 
-/* CSS variables */
+/* CSS Variables */
 :root {
     --primary-color: #1b3768;
     --secondary-color: #e8f3f8;
@@ -11,13 +14,14 @@
     --body-font: Arial, Helvetica, sans-serif;
 }
 
-/* Universal selector */
+/* Universal Selector */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* General Styles */
 body {
     font-family: var(--body-font);
     color: var(--text-color);
@@ -44,7 +48,10 @@ p {
     padding: 8px;
 }
 
-/* Header and navigation */
+/* =====================================================
+   HEADER AND NAVIGATION
+===================================================== */
+
 header {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -55,13 +62,16 @@ header {
     border-bottom: 4px solid var(--primary-color);
 }
 
-.logo {
+/* Website Logo */
+.logo,
+header > img {
     display: block;
     width: 120px;
     height: auto;
+    object-fit: contain;
 }
 
-/* Navigation */
+/* Navigation List - Existing About and Contact Pages */
 header nav ul {
     display: flex;
     justify-content: space-around;
@@ -71,6 +81,7 @@ header nav ul {
     list-style: none;
 }
 
+/* Navigation Links - New Home and Trips Pages */
 header nav a {
     display: block;
     padding: 8px 16px;
@@ -82,12 +93,17 @@ header nav a {
 }
 
 header nav a:hover,
-header nav a:focus {
+header nav a:focus,
+header nav a.active {
     color: var(--accent2-color);
     background-color: var(--primary-color);
 }
 
-/* Hero section */
+/* =====================================================
+   ABOUT US PAGE
+   HERO SECTION
+===================================================== */
+
 .hero {
     position: relative;
     margin-top: 16px;
@@ -138,7 +154,11 @@ header nav a:focus {
     border: 2px solid #ffffff;
 }
 
-/* History section */
+/* =====================================================
+   ABOUT US PAGE
+   HISTORY SECTION
+===================================================== */
+
 .history {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -167,7 +187,11 @@ header nav a:focus {
     object-fit: cover;
 }
 
-/* Adventures section */
+/* =====================================================
+   ABOUT US PAGE
+   ADVENTURES SECTION
+===================================================== */
+
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -201,109 +225,17 @@ header nav a:focus {
     font-size: 0.85rem;
 }
 
-/* Footer and social media links */
-footer {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 16px;
-    padding: 16px;
-    background-color: var(--secondary-color);
-    border-top: 1px solid #cbd5df;
-}
+/* =====================================================
+   CONTACT US PAGE
+===================================================== */
 
-footer .copyright {
-    margin: 0;
-    padding: 8px 0;
-}
-
-.socialmedia {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 12px;
-}
-
-.socialmedia a {
-    display: block;
-    text-decoration: none;
-}
-
-.socialmedia img {
-    display: block;
-    width: 40px;
-    height: 40px;
-}
-
-/* Responsive design */
-@media (max-width: 600px) {
-
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 16px;
-    }
-
-    header nav ul {
-        justify-content: center;
-    }
-
-    .hero {
-        min-height: auto;
-    }
-
-    .hero h1 {
-        top: 12px;
-        font-size: 1.25rem;
-    }
-
-    .hero article {
-        position: static;
-        margin-top: 0;
-    }
-
-    .history {
-        grid-template-columns: 1fr;
-    }
-
-    .history h2 {
-        grid-column: 1;
-    }
-
-    .history img {
-        max-width: 100%;
-    }
-
-    .adventures {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .adventures h2 {
-        grid-column: 1 / -1;
-    }
-
-    footer {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        text-align: center;
-    }
-
-    .socialmedia {
-        justify-content: center;
-    }
-}
-
-/* =========================================
-   Contact Us Page
-========================================= */
-
-/* Main page heading */
+/* Main Page Heading */
 main > h1 {
     margin: 24px 0;
     text-align: center;
 }
 
-/* Company information */
+/* Company Information */
 .company-info {
     margin: 24px 0;
     padding: 20px;
@@ -331,7 +263,7 @@ main > h1 {
     font-weight: bold;
 }
 
-/* Contact content: map and form */
+/* Contact Content: Map and Form */
 .contact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -359,7 +291,7 @@ main > h1 {
     border: 0;
 }
 
-/* Contact form */
+/* Contact Form */
 .contact-form {
     min-width: 0;
 }
@@ -407,7 +339,7 @@ main > h1 {
     resize: vertical;
 }
 
-/* Message purpose radio buttons */
+/* Message Purpose Radio Buttons */
 .contact-form .message-purpose {
     display: flex;
     flex-direction: column;
@@ -430,7 +362,7 @@ main > h1 {
     accent-color: var(--primary-color);
 }
 
-/* Newsletter checkbox */
+/* Newsletter Checkbox on Contact Page */
 .contact-form .newsletter label {
     display: flex;
     align-items: center;
@@ -439,7 +371,7 @@ main > h1 {
     cursor: pointer;
 }
 
-/* Submit button */
+/* Contact Form Submit Button */
 .contact-form button {
     width: 100%;
     padding: 12px;
@@ -458,7 +390,7 @@ main > h1 {
     color: var(--primary-color);
 }
 
-/* Employee profiles */
+/* Employee Profiles */
 .employee-profiles {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -496,12 +428,568 @@ main > h1 {
     color: var(--primary-color);
 }
 
-/* =========================================
-   Contact Page Responsive Design
-========================================= */
+/* =====================================================
+   HOME AND TRIPS PAGE
+   FULL-WIDTH MAIN LAYOUT
+===================================================== */
 
-@media (max-width: 600px) {
+main:has(.home-hero),
+main:has(.trips-hero) {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
 
+/* =====================================================
+   HOME AND TRIPS PAGE
+   HERO SECTIONS
+===================================================== */
+
+.home-hero,
+.trips-hero {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+}
+
+.home-hero > img,
+.trips-hero > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dark Overlay */
+.home-hero::after,
+.trips-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* Hero Text */
+.home-hero-content,
+.trips-hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    width: 85%;
+    max-width: 850px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.home-hero-content h1,
+.trips-hero-content h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.home-hero-content p,
+.trips-hero-content p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin: 0 0 25px;
+    padding: 0;
+    color: #ffffff;
+}
+
+/* Hero and Call-to-Action Buttons */
+.hero-button,
+.cta-button,
+.trip-button {
+    display: inline-block;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.hero-button:hover,
+.cta-button:hover,
+.trip-button:hover {
+    background-color: #ffffff;
+    color: var(--primary-color);
+}
+
+/* =====================================================
+   HOME PAGE
+   NEWSLETTER SECTION
+===================================================== */
+
+.newsletter {
+    background-color: var(--secondary-color);
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.newsletter h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.newsletter p {
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+/* Newsletter Form */
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    flex: 1 1 220px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab7c4;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.newsletter-form button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+}
+
+/* =====================================================
+   HOME PAGE
+   CALL TO ACTION
+===================================================== */
+
+.home-cta {
+    text-align: center;
+    padding: 55px 20px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.home-cta h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.home-cta p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* =====================================================
+   HOME PAGE
+   PURPOSE AND OFFERINGS GRID
+===================================================== */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 5%;
+    background-color: var(--secondary-color);
+}
+
+.home-grid-item {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.home-grid-item img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.home-grid-text {
+    padding: 25px;
+}
+
+.home-grid-text h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.home-grid-text p {
+    line-height: 1.8;
+}
+
+/* =====================================================
+   TRIPS PAGE
+   INTRODUCTION
+===================================================== */
+
+.trips-intro {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.trips-intro h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.trips-intro p {
+    line-height: 1.8;
+}
+
+/* =====================================================
+   TRIPS PAGE
+   TRIP CARDS GRID
+===================================================== */
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 25px;
+    padding: 40px 5%;
+    background-color: var(--secondary-color);
+}
+
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-5px);
+}
+
+.trip-card > img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.trip-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+}
+
+.trip-card-content h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.trip-card-content p {
+    line-height: 1.7;
+}
+
+.trip-card-content .trip-level {
+    color: #b66a00;
+    font-weight: bold;
+}
+
+.trip-card-content ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.trip-button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* =====================================================
+   TRIPS PAGE
+   COMPARISON TABLE
+===================================================== */
+
+.trip-table-section {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.trip-table-section h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.trip-table-section > p {
+    line-height: 1.8;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+.trip-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.trip-table th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 16px;
+}
+
+.trip-table td {
+    padding: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.trip-table tbody tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+.trip-table tbody tr:hover {
+    background-color: #fce5c8;
+}
+
+/* =====================================================
+   TRIPS PAGE
+   FINAL CALL TO ACTION
+===================================================== */
+
+.trips-cta {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.trips-cta h2 {
+    font-family: var(--heading-font);
+    color: #ffffff;
+    font-size: 1.8rem;
+}
+
+.trips-cta p {
+    max-width: 750px;
+    margin: 20px auto 30px;
+    line-height: 1.8;
+    color: #ffffff;
+}
+
+/* =====================================================
+   FOOTER AND SOCIAL MEDIA LINKS
+===================================================== */
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: var(--secondary-color);
+    border-top: 1px solid #cbd5df;
+}
+
+footer .copyright {
+    margin: 0;
+    padding: 8px 0;
+}
+
+/* Support both existing and new footer class names */
+.socialmedia,
+.sociallinks {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.socialmedia a,
+.sociallinks a {
+    display: block;
+    text-decoration: none;
+}
+
+.socialmedia img,
+.sociallinks img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.socialmedia a:hover img,
+.sociallinks a:hover img {
+    transform: scale(1.15);
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   TABLETS
+===================================================== */
+
+@media screen and (max-width: 850px) {
+
+    /* Header */
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 16px;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+
+    /* About Page */
+    .history {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Contact Page */
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .employee-profiles {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Home Page */
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Trips Page */
+    .trip-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   MOBILE PHONES
+===================================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* Header and Navigation */
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding: 15px 10px;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+
+    header nav a {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    /* About Page Hero */
+    .hero {
+        min-height: auto;
+    }
+
+    .hero h1 {
+        top: 12px;
+        font-size: 1.25rem;
+    }
+
+    .hero article {
+        position: static;
+        margin-top: 0;
+    }
+
+    /* About Page History */
+    .history {
+        grid-template-columns: 1fr;
+    }
+
+    .history h2 {
+        grid-column: 1;
+    }
+
+    .history img {
+        max-width: 100%;
+    }
+
+    /* About Page Adventures */
+    .adventures {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .adventures h2 {
+        grid-column: 1 / -1;
+    }
+
+    /* Contact Page */
     .contact-content {
         grid-template-columns: 1fr;
     }
@@ -525,4 +1013,77 @@ main > h1 {
     .employee-profiles img {
         height: 250px;
     }
+
+    /* Home and Trips Hero */
+    .home-hero,
+    .trips-hero {
+        height: 400px;
+    }
+
+    .home-hero-content,
+    .trips-hero-content {
+        width: 90%;
+    }
+
+    .home-hero-content h1,
+    .trips-hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .home-hero-content p,
+    .trips-hero-content p {
+        font-size: 1rem;
+    }
+
+    /* Home Newsletter */
+    .newsletter {
+        padding: 35px 15px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    /* Home Grid */
+    .home-grid {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+
+    .home-grid-item img {
+        height: 220px;
+    }
+
+    /* Trips Grid */
+    .trip-grid {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+    }
+
+    .trip-card > img {
+        height: 240px;
+    }
+
+    /* Trips Table */
+    .trip-table-section {
+        padding: 35px 15px;
+    }
+
+    /* Footer */
+    footer {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+    }
+
+    .socialmedia,
+    .sociallinks {
+        justify-content: center;
+    }
+
 }
